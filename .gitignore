@@ -1,0 +1,8 @@
+/target/
+/reports/
+/screenshots/
+.DS_Store
+*.log
+*.iml
+/.idea/
+/.settings/

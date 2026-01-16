@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [KIB - Swagger Notes API Automation]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="E2E Scenarios(failed)">
+    <classes>
+      <class name="com.kib.api.tests.E2EApiFlowTest">
+        <methods>
+          <include name="deleteNote"/>
+          <include name="createNote"/>
+          <include name="loginUser"/>
+          <include name="updateNote"/>
+          <include name="registerNewUser"/>
+          <include name="changePassword"/>
+        </methods>
+      </class> <!-- com.kib.api.tests.E2EApiFlowTest -->
+    </classes>
+  </test> <!-- E2E Scenarios(failed) -->
+  <test thread-count="5" name="User Positive Scenarios(failed)">
+    <classes>
+      <class name="com.kib.api.tests.UserPositiveTests">
+        <methods>
+          <include name="setupUser"/>
+          <include name="updateProfile"/>
+          <include name="logout"/>
+        </methods>
+      </class> <!-- com.kib.api.tests.UserPositiveTests -->
+    </classes>
+  </test> <!-- User Positive Scenarios(failed) -->
+  <test thread-count="5" name="Notes Negative Scenarios(failed)">
+    <classes>
+      <class name="com.kib.api.tests.NotesNegativeTests">
+        <methods>
+          <include name="deleteNoteInvalidId"/>
+          <include name="updateNoteInvalidId"/>
+          <include name="setupUser"/>
+        </methods>
+      </class> <!-- com.kib.api.tests.NotesNegativeTests -->
+    </classes>
+  </test> <!-- Notes Negative Scenarios(failed) -->
+</suite> <!-- Failed suite [KIB - Swagger Notes API Automation] -->
